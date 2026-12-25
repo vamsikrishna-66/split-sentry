@@ -1,0 +1,6 @@
+{"id":"a","split":"train","speaker":"42","clip":"x"}
+{"id":"b","split":"train","speaker":"42","clip":"y"}
+{"id":"c","split":"test","speaker":"13","clip":"y"}
+{"id":"d","split":"train","speaker":"58"}
+{"id":"e","split":"test","speaker":"61"}
+{"id":"f","split":"test","speaker":"72"}
